@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed_cache
+*.egg-info/
+*.cfg
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ruff
+.ruff_cache/
+
+# virtualenv
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit)
+.env
+.env.*
+*.key
+*.pem
+*.crt
+secrets/
+
+# Project data
+.vericlave3/
+
+# Binary artifacts
+*.tar.gz
+*.zip
+*.exe
+*.dmg
+*.sha256
+*.sha512
+*.asc

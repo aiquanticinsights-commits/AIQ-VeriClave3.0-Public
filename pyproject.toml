@@ -1,0 +1,31 @@
+[project]
+name = "aiq-vericlave3-client"
+version = "3.0.0a1"
+description = "Open-source client SDK for AIQ-VeriClave3.0 verification platform"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "AIQ-VeriClave3.0"}]
+dependencies = [
+    "httpx>=0.24",
+    "pyyaml>=6.0",
+    "pydantic>=2.0",
+    "click>=8.0",
+]
+
+[project.scripts]
+vericlave3-client = "vericlave3_client.cli.main:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.5",
+    "mypy>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["vericlave3_client*"]
+
+[tool.ruff]
+line-length = 100
