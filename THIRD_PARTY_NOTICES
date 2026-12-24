@@ -1,0 +1,22 @@
+THIRD-PARTY NOTICES
+
+AIQ-VeriClave-SDK
+Copyright 2026 AIQ-VeriClave3.0
+
+This product includes software developed by the AIQ-VeriClave3.0 project
+and its contributors.
+
+The following third-party components are used by the public client SDK:
+
+- httpx (BSD-3-Clause) — HTTP client for the SDK
+- pydantic (MIT) — Data validation and settings management for SDK DTOs
+- click (BSD-3-Clause) — Command-line interface creation
+- PyYAML (MIT) — YAML configuration parsing (optional)
+
+The proprietary verification core binary is distributed separately under a
+commercial End User License Agreement (EULA) and is not covered by this
+NOTICE or the Apache-2.0 license.
+
+External EDA tools (Verilator, Yosys, SymbiYosys, Icarus Verilog, Cocotb,
+Vivado) are not bundled with this SDK and are invoked externally by the
+proprietary core only. Their respective distribution licenses apply.

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceRecordSummary",
+  "type": "object",
+  "required": ["id", "sequence", "timestamp", "verdict"],
+  "properties": {
+    "id": {"type": "string"},
+    "sequence": {"type": "integer"},
+    "timestamp": {"type": "string"},
+    "verdict": {"type": "string"},
+    "tool": {"type": "string"},
+    "test_id": {"type": "string"},
+    "artefact_path": {"type": "string"},
+    "reviewer": {"type": "string"},
+    "decision": {"type": "string"}
+  },
+  "additionalProperties": false
+}

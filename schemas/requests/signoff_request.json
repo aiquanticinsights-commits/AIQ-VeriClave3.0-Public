@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SignoffRequest",
+  "type": "object",
+  "required": ["run_id", "sequence", "decision"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "sequence": {"type": "integer"},
+    "decision": {"type": "string", "enum": ["APPROVE", "REJECT", "WAIVER"]},
+    "rationale": {"type": "string"}
+  },
+  "additionalProperties": false
+}

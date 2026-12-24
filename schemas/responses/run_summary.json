@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunSummary",
+  "type": "object",
+  "required": ["run_id", "status", "agent_count"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "status": {"type": "string"},
+    "agent_count": {"type": "integer"},
+    "generated_at": {"type": "string"}
+  },
+  "additionalProperties": false
+}

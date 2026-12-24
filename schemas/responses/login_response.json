@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LoginResponse",
+  "type": "object",
+  "required": ["session_id", "principal_id", "project_id", "role"],
+  "properties": {
+    "session_id": {"type": "string"},
+    "principal_id": {"type": "string"},
+    "project_id": {"type": "string"},
+    "role": {"type": "string"},
+    "roles": {"type": "array", "items": {"type": "string"}},
+    "expires_at": {"type": "string"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BulkSignoffRequest",
+  "type": "object",
+  "required": ["run_ids", "decision"],
+  "properties": {
+    "run_ids": {"type": "array", "items": {"type": "string"}},
+    "decision": {"type": "string", "enum": ["APPROVE", "REJECT", "WAIVER"]},
+    "rationale": {"type": "string"}
+  },
+  "additionalProperties": false
+}

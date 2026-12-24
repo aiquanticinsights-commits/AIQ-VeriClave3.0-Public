@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LoginRequest",
+  "type": "object",
+  "required": ["principal_id"],
+  "properties": {
+    "principal_id": {"type": "string", "description": "Named human or service account id"},
+    "password": {"type": "string", "description": "Account password"},
+    "project_id": {"type": "string", "description": "Optional project authorization context"},
+    "role": {"type": "string", "description": "Ignored by server; role is assigned server-side"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SignoffResponse",
+  "type": "object",
+  "required": ["status", "sequence", "reviewer", "decision"],
+  "properties": {
+    "status": {"type": "string"},
+    "sequence": {"type": "integer"},
+    "reviewer": {"type": "string"},
+    "decision": {"type": "string"},
+    "rationale": {"type": "string"}
+  },
+  "additionalProperties": false
+}
